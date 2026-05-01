@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EnergyMonitor.API/EnergyMonitor.API.csproj" />
+  <Project Path="EnergyMonitor.Tests/EnergyMonitor.Tests.csproj" />
+</Solution>
